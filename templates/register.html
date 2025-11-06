@@ -1,0 +1,27 @@
+<h1>
+    signup
+</h1>
+{% for message in messages
+    %}
+<h5>
+    {{message}}
+</h5>
+{{%end for%}}
+<form action="{% url 'register' %}" method="POST">
+    {% csrf_token %}
+<p>
+    Username
+</p>
+<input type="text" name="Username">
+<p>Email</p>
+<input type="email" name="email">
+<p>password</p>
+<input type="password" name="password">
+<p>Confirm password</p>
+<input type="password" name="password2"><br>
+
+<input type="submit" value="register">
+
+
+
+</form>

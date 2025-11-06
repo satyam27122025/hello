@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learn & Play | Educational Gaming</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="page-wrapper">
+    <!-- All your current HTML content goes here -->
+  </div>
+</body>
+
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <i class="fas fa-brain"></i>
+      <span>Learn & Play</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="aboutUS">About</a>
+      <a href="game">Game</a>
+      <a href="game3.html">Map Game</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="shop.html">Shop</a>
+      <a href="student_profile.html"> Student Profile</a>
+      <a href="reward.html">Coins</a>
+      <a href="login.html">Login</a>
+      <a href="teacher.html">Teacher Login</a>
+      <a href="signup.html" class="highlight">Sign Up</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <div class="hero-text">
+      <h1><span class="learn">LEARN</span> &amp; <span class="play">PLAY</span></h1>
+      <p>Unlock Your Potential Through Fun, Educational Games!</p>
+      <div class="cta">
+        <a href="login.html" class="btn primary">Start Your Adventure</a>
+        <a href="game.html" class="btn secondary">Explore Games</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="img1.png" alt="Learning Illustration" />
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Company</h3>
+        <a href="#">About Us</a>
+        <a href="#">Contact</a>
+        <a href="#">Careers</a>
+      </div>
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <a href="#">Game Library</a>
+        <a href="#">Blog</a>
+        <a href="#">FAQ</a>
+      </div>
+      <div class="footer-section">
+        <h3>Legal</h3>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-note">© 2025 Learn & Play. All Rights Reserved.</p>
+  </footer>
+  <script>
+document.body.classList.add('fade-in');
+
+document.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', e => {
+    const href = link.getAttribute('href');
+    if (href && !href.startsWith('#') && !href.startsWith('javascript')) {
+      e.preventDefault();
+      document.body.classList.add('fade-out');
+      setTimeout(() => {
+        window.location.href = href;
+      }, 400); // wait for fade-out animation
+    }
+  });
+});
+</script>
+<script>
+const wrapper = document.getElementById('page-wrapper');
+
+// Animate in on load
+window.addEventListener('load', () => {
+  wrapper.classList.add('animate-in');
+});
+
+// Animate out on link click
+document.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', e => {
+    const href = link.getAttribute('href');
+    if (href && !href.startsWith('#') && !href.startsWith('javascript')) {
+      e.preventDefault();
+      wrapper.classList.remove('animate-in');
+      wrapper.classList.add('animate-out');
+      setTimeout(() => {
+        window.location.href = href;
+      }, 600); // matches CSS transition
+    }
+  });
+});
+</script>
+
+
+</body>
+</html>
+
+
+
